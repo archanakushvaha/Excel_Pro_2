@@ -129,7 +129,7 @@ The dataset contains 250 customer transaction records.
 Through this project, I practiced advanced Excel concepts and learned how to analyze business data, perform statistical calculations, create Pivot Tables, and build a professional dashboard.
 
 ## 🙌 Thank You!
-Video link : 
+Video link : https://drive.google.com/file/d/1jGmcujhlO6t14vvR_sGEJdu7Goox7ld7/view?usp=sharing
 
 Thank you for visiting my **PR.2 Analyzer – Advanced Excel Data Analysis** project!
 
