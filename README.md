@@ -48,6 +48,8 @@ The workbook contains **9 structured sheets**:
 * **R Square ($R^2$):** `0.5982` (~59.8% of the variation in Profit is explained by Sales)
 * **Adjusted R Square:** `0.5961`
 
+Video link : https://drive.google.com/file/d/1FK7JpbeIa2s50V1s2_KQihQVW2Vom3Sy/view?usp=sharing
+
 ---
 
 ## 🚀 How to Use This Workbook
